@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ccapi"
+version = "0.1.0"
+description = "A client for Canon's Camera Control API"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.32,<3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["ccapi/tests"]
+cache_dir = "build/pytest"
